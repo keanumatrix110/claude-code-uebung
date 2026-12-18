@@ -699,7 +699,7 @@ def s33_festival():
 
 
 def s34_banner():
-    banner_and_street((0.2, 2.0, 1.2), (-0.5, 6.0, 3.9), 32)
+    banner_and_street((0.0, 1.0, 1.3), (0.0, 6.0, 3.9), 22)
 
 
 setup()

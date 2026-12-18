@@ -25,7 +25,7 @@ MOVE = {
     "s25_impulse": (1.06, 1.0, 0, 0, 0, 0), "s26_mike_laeuft_roentgen": (1.04, 1.04, 3, -3, 0, 0), "s27_zelt": (1.0, 1.14, 0, 0, 0, -1),
     "s28_karte": (1.1, 1.1, -3, 3, 1, -1), "s29_motel": (1.0, 1.12, 0, 0, 0, 0), "s30_roentgen_block": (1.04, 1.04, 0, 0, 0, 0),
     "s31_leere_kiste": (1.0, 1.03, 0, 0, 0, 0), "s32_ortsschild": (1.0, 1.1, 0, 0, 0, 0), "s33_festival": (1.02, 1.12, 0, 0, 0, -1),
-    "s34_banner": (1.0, 1.07, 2, 0, 0, 0),
+    "s34_banner": (1.0, 1.04, 0, 0, 0, 0),
 }
 HARD_CUT_IN = {"s08_axt", "s31_leere_kiste"}  # dramatic hard cuts, no whip
 XRAY_CIRCLE = {"s21_roentgen_tropfen", "s23_roentgen_schnitt", "s30_roentgen_block"}
