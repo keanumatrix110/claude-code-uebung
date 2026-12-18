@@ -4,3 +4,4 @@ node_modules/
 01-mike-huhn/edit/shots/
 01-mike-huhn/edit/hfproj/assets/shots/
 01-mike-huhn/edit/audio/*.wav
+__pycache__/
