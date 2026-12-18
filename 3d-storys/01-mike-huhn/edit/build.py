@@ -45,7 +45,9 @@ def convert():
             x = os.path.join(src, i + "_x.png")
             if not os.path.exists(x):
                 continue
-            cx, cy, r = 500, 667, 350
+            SCALE = int(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width", "-of", "csv=p=0", n],
+                                       capture_output=True, text=True).stdout.strip()) / 900
+            cx, cy, r = round(500 * SCALE), round(667 * SCALE), round(350 * SCALE)
             ring = f"between(hypot(X-{cx},Y-{cy}),{r - 2},{r + 9})"
             fc = (f"[1]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lt(hypot(X-{cx},Y-{cy}),{r}),255,0)'[m];"
                   f"[0]format=rgba[n];[n][m]overlay=format=auto,format=rgb24,"
