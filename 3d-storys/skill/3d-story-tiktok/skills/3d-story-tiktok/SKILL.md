@@ -70,7 +70,9 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 - Gesprochenes sichtbar machen (Hilferuf erscheint als Schrift im Raum).
 - Abstraktes sichtbar machen (Zeit als Uhr auf einem Organ, Ausbreitung als Objekte über einer Erdkugel).
 ### Untertitel
-- Einzeilig, zentriert, Textmitte bei 77 bis 79 % der Bildhöhe (ca. y = 1490 bis 1515 px bei 1920 px).
+- Einzeilig. Position: an der Unterkante der sicheren Zone, Textblock ca. y = 1140 bis 1236 px (59 bis 64 %), links ab 120 px, rechts 200 px frei für TikToks Buttonleiste. Prüfen mit `npx hyperframes check --safe-zone tiktok` (0 Warnungen).
+  - Hinweis: Die Referenzen setzen Untertitel bei 77 bis 79 %. Dort liegen sie laut HyperFrames unter TikToks Nutzername/Beschreibung. Wir bleiben in der sicheren Zone.
+- Höchstens 16 Zeichen pro Einblendung, sonst ragt die Zeile in die Buttonleiste.
 - Weiß, fette runde Grotesk, feine dunkle Kontur plus weicher Schatten, Groß-/Kleinschreibung wie gesprochen.
 - Glyphenhöhe ca. 2,6 % der Bildhöhe (ca. 50 px), also klein und ruhig.
 - Keine Farbhervorhebung, keine Pop-Animation.
@@ -84,7 +86,10 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 - Pegel: in Sprechpausen 4 bis 7 dB unter dem Pegel der Stimme. Musik endet mit dem Video, nach dem letzten Wort auf ca. -30 dBFS abfallen.
 - Nur lizenzfreie oder selbst erzeugte Musik.
 ### Mastering
-- Gesamtlautheit ca. -11 LUFS integriert, Loudness Range 2 bis 3 LU, True Peak höchstens -1 dBTP.
+- Gesamtlautheit -11 bis -12,5 LUFS integriert, Loudness Range 2 bis 3 LU, True Peak höchstens -1 dBTP.
+- Reihenfolge (gemessen bei Video 01): erst die Stimme allein komprimieren und limitieren, dann Musik relativ zur bearbeiteten Stimme anlegen, zuletzt leichte Gesamtverstärkung mit Limiter. Wird erst am Ende hart limitiert, schrumpft der Abstand Stimme/Musik von 6 auf ca. 1 dB.
+- Keine dynamische Lautheitsnormalisierung (loudnorm ohne linear): sie hebt die Pausen auf Stimmlautstärke an.
+- Nach dem Mastern den Abstand Stimme zu Pausen erneut messen (Ziel 4 bis 7 dB).
 
 ## 6. Sound
 - Wenige, leise Soundeffekte, die genau zum Bild passen und synchron zum Ereignis im Bild liegen.
@@ -99,6 +104,9 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
   - Das ganze Video auf Keanus Rechner mit Grafikkarte rendern (Blender lokal, per Remote Control mit der Session verbunden) oder auf einer GPU-Renderfarm.
 - Realistische Figuren brauchen fertige Assets. Hosts für Asset-Downloads sind in der Cloud gesperrt, nur Paketregister sind erreichbar. Assets lädt Keanu auf seinem Rechner herunter.
 - Fehlt ein Programm oder Zugang: Keanu Schritt für Schritt erklären, was er einrichten muss.
+- Produktion in der Cloud (Video 01): Jede Einstellung als Einzelbild rendern (900x1600, 40 Samples, ca. 1,5 bis 2 min pro Bild), Bewegung über Kamerafahrten und Wischübergänge in HyperFrames. Echte Figurenanimation nur auf Keanus PC.
+- HyperFrames: GSAP und Schriften lokal im Projekt einbinden (`assets/lib`, `assets/fonts`), weil der Render-Browser Dateien aus dem Netz nicht zuverlässig lädt. Generator-Skript `build.py` baut `index.html` aus `shots.json` und `words.json`.
+- Stimme per ElevenLabs: Antwort enthält Wort-Zeitstempel, die direkt für Schnitt und Untertitel genutzt werden. Vor dem Erzeugen Credits prüfen (`estimate_only`). eleven_v4 kostet ca. 577 Credits für 40 s, eleven_turbo_v2_5 ca. 289. Bei knappen Credits Musik und Soundeffekte selbst erzeugen (lizenzfrei, Skript `audio/make_audio.py`).
 - Gemeinsame Blender-Bausteine liegen im Repo unter `3d-storys/blender/lib.py` (Huhn, Licht, Kamera, Materialien). Wiederverwenden statt neu bauen.
 - Technische Stolperfallen (gemessen 18.12.2026, Blender 5.3.1):
   - EEVEE läuft in der Cloud nicht (keine Grafikschnittstelle). Immer Cycles auf der CPU.

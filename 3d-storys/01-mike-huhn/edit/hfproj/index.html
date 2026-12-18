@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Nunito"; src: url("assets/fonts/Nunito-ExtraBold.woff2") format("woff2"); font-weight: 800; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .shot { position: absolute; inset: 0; overflow: hidden; background: #000; }
+      .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 45%; }
+      .cap { position: absolute; left: 120px; right: 200px; top: 1140px; height: 96px; z-index: 100;
+              display: flex; align-items: center; justify-content: center; text-align: center; }
+      .cap span { font-family: "Nunito", sans-serif; font-weight: 800; font-size: 68px; line-height: 1; color: #fff;
+                   white-space: nowrap; -webkit-text-stroke: 7px rgba(12, 12, 12, 0.85); paint-order: stroke fill;
+                   text-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.9" data-width="1080" data-height="1920">
+      <div id="c0" class="clip shot" style="z-index:10" data-start="0.000" data-duration="1.250" data-track-index="1">
+        <img id="i0" src="assets/shots/s01_hof.jpg" alt="" />
+      </div>
+      <div id="c1" class="clip shot" style="z-index:11" data-start="1.050" data-duration="0.900" data-track-index="1">
+        <img id="i1" src="assets/shots/s02_kalender.jpg" alt="" />
+      </div>
+      <div id="c2" class="clip shot" style="z-index:12" data-start="1.750" data-duration="2.200" data-track-index="1">
+        <img id="i2" src="assets/shots/s03_halsende.jpg" alt="" />
+      </div>
+      <div id="c3" class="clip shot" style="z-index:13" data-start="3.750" data-duration="1.250" data-track-index="1">
+        <img id="i3" src="assets/shots/s04_luftbild.jpg" alt="" />
+      </div>
+      <div id="c4" class="clip shot" style="z-index:14" data-start="4.800" data-duration="1.400" data-track-index="1">
+        <img id="i4" src="assets/shots/s05_farmhaus.jpg" alt="" />
+      </div>
+      <div id="c5" class="clip shot" style="z-index:15" data-start="6.000" data-duration="1.350" data-track-index="1">
+        <img id="i5" src="assets/shots/s06_wandkalender.jpg" alt="" />
+      </div>
+      <div id="c6" class="clip shot" style="z-index:16" data-start="7.150" data-duration="2.000" data-track-index="1">
+        <img id="i6" src="assets/shots/s07_kochtopf.jpg" alt="" />
+      </div>
+      <div id="c7" class="clip shot" style="z-index:17" data-start="9.150" data-duration="1.200" data-track-index="1">
+        <img id="i7" src="assets/shots/s08_axt.jpg" alt="" />
+      </div>
+      <div id="c8" class="clip shot" style="z-index:18" data-start="10.150" data-duration="0.800" data-track-index="1">
+        <img id="i8" src="assets/shots/s09_schatten.jpg" alt="" />
+      </div>
+      <div id="c9" class="clip shot" style="z-index:19" data-start="10.750" data-duration="1.250" data-track-index="1">
+        <img id="i9" src="assets/shots/s10_federn.jpg" alt="" />
+      </div>
+      <div id="c10" class="clip shot" style="z-index:20" data-start="11.800" data-duration="1.450" data-track-index="1">
+        <img id="i10" src="assets/shots/s11_steht_auf.jpg" alt="" />
+      </div>
+      <div id="c11" class="clip shot" style="z-index:21" data-start="13.050" data-duration="1.150" data-track-index="1">
+        <img id="i11" src="assets/shots/s12_krallen.jpg" alt="" />
+      </div>
+      <div id="c12" class="clip shot" style="z-index:22" data-start="14.000" data-duration="0.900" data-track-index="1">
+        <img id="i12" src="assets/shots/s13_axt_boden.jpg" alt="" />
+      </div>
+      <div id="c13" class="clip shot" style="z-index:23" data-start="14.700" data-duration="1.200" data-track-index="1">
+        <img id="i13" src="assets/shots/s14_sonnenaufgang.jpg" alt="" />
+      </div>
+      <div id="c14" class="clip shot" style="z-index:24" data-start="15.700" data-duration="0.900" data-track-index="1">
+        <img id="i14" src="assets/shots/s15_huehner_picken.jpg" alt="" />
+      </div>
+      <div id="c15" class="clip shot" style="z-index:25" data-start="16.400" data-duration="1.300" data-track-index="1">
+        <img id="i15" src="assets/shots/s16_mike_pickt.jpg" alt="" />
+      </div>
+      <div id="c16" class="clip shot" style="z-index:26" data-start="17.500" data-duration="1.700" data-track-index="1">
+        <img id="i16" src="assets/shots/s17_kiste.jpg" alt="" />
+      </div>
+      <div id="c17" class="clip shot" style="z-index:27" data-start="19.000" data-duration="1.200" data-track-index="1">
+        <img id="i17" src="assets/shots/s18_milch_pipette.jpg" alt="" />
+      </div>
+      <div id="c18" class="clip shot" style="z-index:28" data-start="20.000" data-duration="0.900" data-track-index="1">
+        <img id="i18" src="assets/shots/s19_tropfen.jpg" alt="" />
+      </div>
+      <div id="c19" class="clip shot" style="z-index:29" data-start="20.700" data-duration="1.100" data-track-index="1">
+        <img id="i19" src="assets/shots/s20_pipette_hals.jpg" alt="" />
+      </div>
+      <div id="c20" class="clip shot" style="z-index:30" data-start="21.600" data-duration="1.400" data-track-index="1">
+        <img id="i20" src="assets/shots/s21_roentgen_tropfen.jpg" alt="" />
+      </div>
+      <div id="c21" class="clip shot" style="z-index:31" data-start="22.800" data-duration="1.450" data-track-index="1">
+        <img id="i21" src="assets/shots/s22_labor.jpg" alt="" />
+      </div>
+      <div id="c22" class="clip shot" style="z-index:32" data-start="24.050" data-duration="1.450" data-track-index="1">
+        <img id="i22" src="assets/shots/s23_roentgen_schnitt.jpg" alt="" />
+      </div>
+      <div id="c23" class="clip shot" style="z-index:33" data-start="25.300" data-duration="1.550" data-track-index="1">
+        <img id="i23" src="assets/shots/s24_roentgen_hirnstamm.jpg" alt="" />
+      </div>
+      <div id="c24" class="clip shot" style="z-index:34" data-start="26.650" data-duration="1.350" data-track-index="1">
+        <img id="i24" src="assets/shots/s25_impulse.jpg" alt="" />
+      </div>
+      <div id="c25" class="clip shot" style="z-index:35" data-start="27.800" data-duration="1.450" data-track-index="1">
+        <img id="i25" src="assets/shots/s26_mike_laeuft_roentgen.jpg" alt="" />
+      </div>
+      <div id="c26" class="clip shot" style="z-index:36" data-start="29.050" data-duration="1.300" data-track-index="1">
+        <img id="i26" src="assets/shots/s27_zelt.jpg" alt="" />
+      </div>
+      <div id="c27" class="clip shot" style="z-index:37" data-start="30.150" data-duration="1.650" data-track-index="1">
+        <img id="i27" src="assets/shots/s28_karte.jpg" alt="" />
+      </div>
+      <div id="c28" class="clip shot" style="z-index:38" data-start="31.600" data-duration="1.750" data-track-index="1">
+        <img id="i28" src="assets/shots/s29_motel.jpg" alt="" />
+      </div>
+      <div id="c29" class="clip shot" style="z-index:39" data-start="33.150" data-duration="0.650" data-track-index="1">
+        <img id="i29" src="assets/shots/s30_roentgen_block.jpg" alt="" />
+      </div>
+      <div id="c30" class="clip shot" style="z-index:40" data-start="33.800" data-duration="1.350" data-track-index="1">
+        <img id="i30" src="assets/shots/s31_leere_kiste.jpg" alt="" />
+      </div>
+      <div id="c31" class="clip shot" style="z-index:41" data-start="34.950" data-duration="1.250" data-track-index="1">
+        <img id="i31" src="assets/shots/s32_ortsschild.jpg" alt="" />
+      </div>
+      <div id="c32" class="clip shot" style="z-index:42" data-start="36.000" data-duration="1.600" data-track-index="1">
+        <img id="i32" src="assets/shots/s33_festival.jpg" alt="" />
+      </div>
+      <div id="c33" class="clip shot" style="z-index:43" data-start="37.400" data-duration="1.500" data-track-index="1">
+        <img id="i33" src="assets/shots/s34_banner.jpg" alt="" />
+      </div>
+      <div class="clip cap" data-start="0.000" data-duration="0.522" data-track-index="2"><span>Wie konnte</span></div>
+      <div class="clip cap" data-start="0.522" data-duration="0.558" data-track-index="2"><span>dieses Huhn</span></div>
+      <div class="clip cap" data-start="1.080" data-duration="0.696" data-track-index="2"><span>achtzehn Monate</span></div>
+      <div class="clip cap" data-start="1.776" data-duration="0.476" data-track-index="2"><span>ohne Kopf</span></div>
+      <div class="clip cap" data-start="2.252" data-duration="0.776" data-track-index="2"><span>leben?</span></div>
+      <div class="clip cap" data-start="3.843" data-duration="0.975" data-track-index="2"><span>Colorado,</span></div>
+      <div class="clip cap" data-start="4.818" data-duration="2.076" data-track-index="2"><span>1945.</span></div>
+      <div class="clip cap" data-start="7.198" data-duration="0.499" data-track-index="2"><span>Es soll in</span></div>
+      <div class="clip cap" data-start="7.697" data-duration="1.183" data-track-index="2"><span>den Kochtopf.</span></div>
+      <div class="clip cap" data-start="9.276" data-duration="0.952" data-track-index="2"><span>Die Axt trifft,</span></div>
+      <div class="clip cap" data-start="10.228" data-duration="0.546" data-track-index="2"><span>der Kopf ist</span></div>
+      <div class="clip cap" data-start="10.774" data-duration="0.671" data-track-index="2"><span>ab.</span></div>
+      <div class="clip cap" data-start="11.842" data-duration="0.604" data-track-index="2"><span>Doch das Huhn</span></div>
+      <div class="clip cap" data-start="12.446" data-duration="0.847" data-track-index="2"><span>steht auf und</span></div>
+      <div class="clip cap" data-start="13.293" data-duration="1.136" data-track-index="2"><span>läuft weiter.</span></div>
+      <div class="clip cap" data-start="14.733" data-duration="0.522" data-track-index="2"><span>Am nächsten</span></div>
+      <div class="clip cap" data-start="15.255" data-duration="0.906" data-track-index="2"><span>Morgen versucht</span></div>
+      <div class="clip cap" data-start="16.161" data-duration="1.089" data-track-index="2"><span>es zu picken.</span></div>
+      <div class="clip cap" data-start="17.554" data-duration="0.685" data-track-index="2"><span>Der Farmer nennt</span></div>
+      <div class="clip cap" data-start="18.239" data-duration="0.824" data-track-index="2"><span>es Mike</span></div>
+      <div class="clip cap" data-start="19.063" data-duration="0.662" data-track-index="2"><span>und füttert es</span></div>
+      <div class="clip cap" data-start="19.725" data-duration="0.987" data-track-index="2"><span>per Pipette,</span></div>
+      <div class="clip cap" data-start="20.712" data-duration="0.627" data-track-index="2"><span>direkt in den</span></div>
+      <div class="clip cap" data-start="21.339" data-duration="1.194" data-track-index="2"><span>offenen Hals.</span></div>
+      <div class="clip cap" data-start="22.837" data-duration="0.950" data-track-index="2"><span>Der Grund:</span></div>
+      <div class="clip cap" data-start="24.090" data-duration="0.569" data-track-index="2"><span>Die Axt hat</span></div>
+      <div class="clip cap" data-start="24.659" data-duration="0.697" data-track-index="2"><span>fast den ganzen</span></div>
+      <div class="clip cap" data-start="25.356" data-duration="0.429" data-track-index="2"><span>Hirnstamm</span></div>
+      <div class="clip cap" data-start="25.785" data-duration="0.906" data-track-index="2"><span>verschont,</span></div>
+      <div class="clip cap" data-start="26.691" data-duration="0.661" data-track-index="2"><span>und der steuert</span></div>
+      <div class="clip cap" data-start="27.352" data-duration="0.500" data-track-index="2"><span>die meisten</span></div>
+      <div class="clip cap" data-start="27.852" data-duration="1.043" data-track-index="2"><span>Reflexe.</span></div>
+      <div class="clip cap" data-start="29.106" data-duration="0.661" data-track-index="2"><span>Mike wird zum</span></div>
+      <div class="clip cap" data-start="29.767" data-duration="0.813" data-track-index="2"><span>Star und tourt</span></div>
+      <div class="clip cap" data-start="30.580" data-duration="1.055" data-track-index="2"><span>durchs Land.</span></div>
+      <div class="clip cap" data-start="31.660" data-duration="0.522" data-track-index="2"><span>Bis er sich</span></div>
+      <div class="clip cap" data-start="32.182" data-duration="0.616" data-track-index="2"><span>nachts in einem</span></div>
+      <div class="clip cap" data-start="32.798" data-duration="0.406" data-track-index="2"><span>Motel</span></div>
+      <div class="clip cap" data-start="33.204" data-duration="0.627" data-track-index="2"><span>verschluckt und</span></div>
+      <div class="clip cap" data-start="33.831" data-duration="0.973" data-track-index="2"><span>erstickt.</span></div>
+      <div class="clip cap" data-start="35.015" data-duration="0.267" data-track-index="2"><span>Seine</span></div>
+      <div class="clip cap" data-start="35.282" data-duration="0.766" data-track-index="2"><span>Heimatstadt</span></div>
+      <div class="clip cap" data-start="36.048" data-duration="0.709" data-track-index="2"><span>feiert ihn bis</span></div>
+      <div class="clip cap" data-start="36.757" data-duration="0.719" data-track-index="2"><span>heute mit einem</span></div>
+      <div class="clip cap" data-start="37.476" data-duration="1.090" data-track-index="2"><span>Festival.</span></div>
+      <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="38.9" data-volume="1" data-track-index="3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#i0", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:-1, duration:1.250, ease:"none"}, 0.000);
+      tl.fromTo("#i1", {scale:1.06, xPercent:3, yPercent:0}, {scale:1.06, xPercent:-3, yPercent:0, duration:0.900, ease:"none"}, 1.050);
+      tl.fromTo("#c1", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 1.050);
+      tl.to("#c0", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 1.050);
+      tl.fromTo("#i2", {scale:1.0, xPercent:0, yPercent:1}, {scale:1.1, xPercent:0, yPercent:-1, duration:2.200, ease:"none"}, 1.750);
+      tl.fromTo("#c2", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 1.750);
+      tl.to("#c1", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 1.750);
+      tl.fromTo("#i3", {scale:1.15, xPercent:0, yPercent:-2}, {scale:1.02, xPercent:0, yPercent:1, duration:1.250, ease:"none"}, 3.750);
+      tl.fromTo("#c3", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 3.750);
+      tl.to("#c2", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 3.750);
+      tl.fromTo("#i4", {scale:1.04, xPercent:-2, yPercent:0}, {scale:1.12, xPercent:1, yPercent:0, duration:1.400, ease:"none"}, 4.800);
+      tl.fromTo("#c4", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 4.800);
+      tl.to("#c3", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 4.800);
+      tl.fromTo("#i5", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.14, xPercent:0, yPercent:-2, duration:1.350, ease:"none"}, 6.000);
+      tl.fromTo("#c5", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 6.000);
+      tl.to("#c4", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 6.000);
+      tl.fromTo("#i6", {scale:1.02, xPercent:0, yPercent:0}, {scale:1.15, xPercent:0, yPercent:1, duration:2.000, ease:"none"}, 7.150);
+      tl.fromTo("#c6", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 7.150);
+      tl.to("#c5", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 7.150);
+      tl.fromTo("#i7", {scale:1.12, xPercent:0, yPercent:2}, {scale:1.0, xPercent:0, yPercent:0, duration:1.200, ease:"none"}, 9.150);
+      tl.fromTo("#i8", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.08, xPercent:0, yPercent:0, duration:0.800, ease:"none"}, 10.150);
+      tl.fromTo("#c8", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 10.150);
+      tl.to("#c7", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 10.150);
+      tl.fromTo("#i9", {scale:1.05, xPercent:2, yPercent:-1}, {scale:1.12, xPercent:-2, yPercent:1, duration:1.250, ease:"none"}, 10.750);
+      tl.fromTo("#c9", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 10.750);
+      tl.to("#c8", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 10.750);
+      tl.fromTo("#i10", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.1, xPercent:0, yPercent:-1, duration:1.450, ease:"none"}, 11.800);
+      tl.fromTo("#c10", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 11.800);
+      tl.to("#c9", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 11.800);
+      tl.fromTo("#i11", {scale:1.04, xPercent:-3, yPercent:0}, {scale:1.04, xPercent:3, yPercent:0, duration:1.150, ease:"none"}, 13.050);
+      tl.fromTo("#c11", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 13.050);
+      tl.to("#c10", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 13.050);
+      tl.fromTo("#i12", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.1, xPercent:0, yPercent:0, duration:0.900, ease:"none"}, 14.000);
+      tl.fromTo("#c12", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 14.000);
+      tl.to("#c11", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 14.000);
+      tl.fromTo("#i13", {scale:1.0, xPercent:0, yPercent:2}, {scale:1.06, xPercent:0, yPercent:-2, duration:1.200, ease:"none"}, 14.700);
+      tl.fromTo("#c13", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 14.700);
+      tl.to("#c12", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 14.700);
+      tl.fromTo("#i14", {scale:1.04, xPercent:3, yPercent:0}, {scale:1.04, xPercent:-3, yPercent:0, duration:0.900, ease:"none"}, 15.700);
+      tl.fromTo("#c14", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 15.700);
+      tl.to("#c13", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 15.700);
+      tl.fromTo("#i15", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:0, duration:1.300, ease:"none"}, 16.400);
+      tl.fromTo("#c15", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 16.400);
+      tl.to("#c14", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 16.400);
+      tl.fromTo("#i16", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:-1, duration:1.700, ease:"none"}, 17.500);
+      tl.fromTo("#c16", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 17.500);
+      tl.to("#c15", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 17.500);
+      tl.fromTo("#i17", {scale:1.02, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:0, duration:1.200, ease:"none"}, 19.000);
+      tl.fromTo("#c17", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 19.000);
+      tl.to("#c16", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 19.000);
+      tl.fromTo("#i18", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.15, xPercent:0, yPercent:2, duration:0.900, ease:"none"}, 20.000);
+      tl.fromTo("#c18", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 20.000);
+      tl.to("#c17", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 20.000);
+      tl.fromTo("#i19", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.1, xPercent:0, yPercent:1, duration:1.100, ease:"none"}, 20.700);
+      tl.fromTo("#c19", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 20.700);
+      tl.to("#c18", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 20.700);
+      tl.fromTo("#i20", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.08, xPercent:0, yPercent:0, duration:1.400, ease:"none"}, 21.600);
+      tl.fromTo("#c20", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 21.600);
+      tl.to("#c19", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 21.600);
+      tl.fromTo("#i21", {scale:1.04, xPercent:-2, yPercent:0}, {scale:1.04, xPercent:2, yPercent:0, duration:1.450, ease:"none"}, 22.800);
+      tl.fromTo("#c21", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 22.800);
+      tl.to("#c20", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 22.800);
+      tl.fromTo("#i22", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.1, xPercent:0, yPercent:0, duration:1.450, ease:"none"}, 24.050);
+      tl.fromTo("#c22", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 24.050);
+      tl.to("#c21", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 24.050);
+      tl.fromTo("#i23", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.18, xPercent:0, yPercent:0, duration:1.550, ease:"none"}, 25.300);
+      tl.fromTo("#c23", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 25.300);
+      tl.to("#c22", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 25.300);
+      tl.fromTo("#i24", {scale:1.06, xPercent:0, yPercent:0}, {scale:1.0, xPercent:0, yPercent:0, duration:1.350, ease:"none"}, 26.650);
+      tl.fromTo("#c24", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 26.650);
+      tl.to("#c23", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 26.650);
+      tl.fromTo("#i25", {scale:1.04, xPercent:3, yPercent:0}, {scale:1.04, xPercent:-3, yPercent:0, duration:1.450, ease:"none"}, 27.800);
+      tl.fromTo("#c25", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 27.800);
+      tl.to("#c24", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 27.800);
+      tl.fromTo("#i26", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.14, xPercent:0, yPercent:-1, duration:1.300, ease:"none"}, 29.050);
+      tl.fromTo("#c26", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 29.050);
+      tl.to("#c25", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 29.050);
+      tl.fromTo("#i27", {scale:1.1, xPercent:-3, yPercent:1}, {scale:1.1, xPercent:3, yPercent:-1, duration:1.650, ease:"none"}, 30.150);
+      tl.fromTo("#c27", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 30.150);
+      tl.to("#c26", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 30.150);
+      tl.fromTo("#i28", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:0, duration:1.750, ease:"none"}, 31.600);
+      tl.fromTo("#c28", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 31.600);
+      tl.to("#c27", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 31.600);
+      tl.fromTo("#i29", {scale:1.04, xPercent:0, yPercent:0}, {scale:1.04, xPercent:0, yPercent:0, duration:0.650, ease:"none"}, 33.150);
+      tl.fromTo("#c29", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 33.150);
+      tl.to("#c28", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 33.150);
+      tl.fromTo("#i30", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.03, xPercent:0, yPercent:0, duration:1.350, ease:"none"}, 33.800);
+      tl.fromTo("#i31", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.1, xPercent:0, yPercent:0, duration:1.250, ease:"none"}, 34.950);
+      tl.fromTo("#c31", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 34.950);
+      tl.to("#c30", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 34.950);
+      tl.fromTo("#i32", {scale:1.02, xPercent:0, yPercent:0}, {scale:1.12, xPercent:0, yPercent:-1, duration:1.600, ease:"none"}, 36.000);
+      tl.fromTo("#c32", {xPercent:-30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 36.000);
+      tl.to("#c31", {xPercent:30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 36.000);
+      tl.fromTo("#i33", {scale:1.0, xPercent:0, yPercent:0}, {scale:1.16, xPercent:0, yPercent:0, duration:1.500, ease:"none"}, 37.400);
+      tl.fromTo("#c33", {xPercent:30, filter:"blur(26px)"}, {xPercent:0, filter:"blur(0px)", duration:0.2, ease:"power2.out"}, 37.400);
+      tl.to("#c32", {xPercent:-30, filter:"blur(26px)", duration:0.2, ease:"power2.in"}, 37.400);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

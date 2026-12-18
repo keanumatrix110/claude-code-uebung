@@ -1,0 +1,6 @@
+node_modules/
+.hyperframes/
+# large render outputs, reproducible from blender/*.py
+01-mike-huhn/edit/shots/
+01-mike-huhn/edit/hfproj/assets/shots/
+01-mike-huhn/edit/audio/*.wav

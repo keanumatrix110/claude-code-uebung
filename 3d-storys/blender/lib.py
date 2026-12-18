@@ -264,6 +264,7 @@ def sky(strength=1.0, sun_elev=8.0, sun_rot=60.0):
     s.sky_type = "MULTIPLE_SCATTERING"
     s.sun_elevation = math.radians(sun_elev)
     s.sun_rotation = math.radians(sun_rot)
+    s.sun_disc = False  # direct light comes only from the sun lamp, so shadows have one direction
     nt.links.new(s.outputs["Color"], nt.nodes["Background"].inputs["Color"])
     nt.nodes["Background"].inputs["Strength"].default_value = strength
     return w
@@ -340,3 +341,103 @@ def camera(loc, target, lens=50, fstop=2.8, focus=None):
 def render(path):
     bpy.context.scene.render.filepath = path
     bpy.ops.render.render(write_still=True)
+
+
+def capsule(name, a, b, r, material):
+    """Capsule (limb) between points a and b."""
+    a, b = Vector(a), Vector(b)
+    d = b - a
+    o = obj_add("cylinder", name, (a + b) / 2, (r, r, d.length / 2), material=material, vertices=16)
+    o.rotation_mode = "QUATERNION"
+    o.rotation_quaternion = d.to_track_quat("Z", "Y")
+    for p in (a, b):
+        obj_add("uv_sphere", name + "_j", p, (r, r, r), material=material)
+    return o
+
+
+def person(name, loc, material, height=1.75, rot_z=0.0, walk=0.0):
+    """Simple standing/walking person, meant for silhouettes or out-of-focus backgrounds."""
+    import math as _m
+    x, y, z = loc
+    s = height / 1.75
+    c, si = _m.cos(rot_z), _m.sin(rot_z)
+
+    def P(px, py, pz):
+        return (x + (px * c - py * si) * s, y + (px * si + py * c) * s, z + pz * s)
+    capsule(name + "_legL", P(-walk, 0.09, 0.05), P(0, 0.08, 0.9), 0.075 * s, material)
+    capsule(name + "_legR", P(walk, -0.09, 0.05), P(0, -0.08, 0.9), 0.075 * s, material)
+    t = obj_add("cylinder", name + "_torso", P(0, 0, 1.22), (0.14 * s, 0.2 * s, 0.33 * s), rot=(0, 0, rot_z),
+                material=material, subsurf=1, vertices=24)
+    obj_add("uv_sphere", name + "_head", P(0, 0, 1.66), (0.1 * s, 0.095 * s, 0.115 * s), material=material, subsurf=1)
+    capsule(name + "_armL", P(0, 0.22, 1.48), P(walk * 0.6, 0.25, 0.85), 0.05 * s, material)
+    capsule(name + "_armR", P(0, -0.22, 1.48), P(-walk * 0.6, -0.25, 0.85), 0.05 * s, material)
+    return t
+
+
+def text(body, loc, rot, size, material, extrude=0.005, align="CENTER", font_bold=True):
+    bpy.ops.object.text_add(location=loc, rotation=rot)
+    t = bpy.context.object
+    t.data.body = body
+    t.data.align_x = align
+    t.data.align_y = "CENTER"
+    t.data.size = size
+    t.data.extrude = extrude
+    t.data.materials.append(material)
+    return t
+
+
+def glass_mat(name, color=(0.95, 0.97, 1.0), rough=0.02, ior=1.45):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Transmission Weight"].default_value = 1.0
+    b.inputs["IOR"].default_value = ior
+    return m
+
+
+def glow_mat(name, color, strength):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    e = nt.nodes.new("ShaderNodeEmission")
+    e.inputs["Color"].default_value = (*color, 1)
+    e.inputs["Strength"].default_value = strength
+    nt.links.new(e.outputs[0], nt.nodes["Material Output"].inputs["Surface"])
+    return m
+
+
+def ghost_mat(name="ghost", color=(0.25, 0.6, 1.0), blend=0.35):
+    """X-ray look: transparent with a glowing rim."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = blend
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*color, 1)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lw.outputs["Facing"], mix.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mix.inputs[1])
+    nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], nt.nodes["Material Output"].inputs["Surface"])
+    return m
+
+
+def xrayify(prefix, material):
+    """Swap every mesh of a figure to the x-ray material and drop its feather particles."""
+    for o in bpy.data.objects:
+        if o.type == "MESH" and o.name.startswith(prefix):
+            for mod in list(o.modifiers):
+                if mod.type == "PARTICLE_SYSTEM":
+                    o.modifiers.remove(mod)
+            o.data.materials.clear()
+            o.data.materials.append(material)

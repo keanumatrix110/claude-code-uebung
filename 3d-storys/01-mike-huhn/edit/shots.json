@@ -1,0 +1,206 @@
+[
+ {
+  "id": "s01_hof",
+  "start": 0.0,
+  "end": 1.05,
+  "dur": 1.05
+ },
+ {
+  "id": "s02_kalender",
+  "start": 1.05,
+  "end": 1.75,
+  "dur": 0.7
+ },
+ {
+  "id": "s03_halsende",
+  "start": 1.75,
+  "end": 3.75,
+  "dur": 2.0
+ },
+ {
+  "id": "s04_luftbild",
+  "start": 3.75,
+  "end": 4.8,
+  "dur": 1.05
+ },
+ {
+  "id": "s05_farmhaus",
+  "start": 4.8,
+  "end": 6.0,
+  "dur": 1.2
+ },
+ {
+  "id": "s06_wandkalender",
+  "start": 6.0,
+  "end": 7.15,
+  "dur": 1.15
+ },
+ {
+  "id": "s07_kochtopf",
+  "start": 7.15,
+  "end": 9.15,
+  "dur": 2.0
+ },
+ {
+  "id": "s08_axt",
+  "start": 9.15,
+  "end": 10.15,
+  "dur": 1.0
+ },
+ {
+  "id": "s09_schatten",
+  "start": 10.15,
+  "end": 10.75,
+  "dur": 0.6
+ },
+ {
+  "id": "s10_federn",
+  "start": 10.75,
+  "end": 11.8,
+  "dur": 1.05
+ },
+ {
+  "id": "s11_steht_auf",
+  "start": 11.8,
+  "end": 13.05,
+  "dur": 1.25
+ },
+ {
+  "id": "s12_krallen",
+  "start": 13.05,
+  "end": 14.0,
+  "dur": 0.95
+ },
+ {
+  "id": "s13_axt_boden",
+  "start": 14.0,
+  "end": 14.7,
+  "dur": 0.7
+ },
+ {
+  "id": "s14_sonnenaufgang",
+  "start": 14.7,
+  "end": 15.7,
+  "dur": 1.0
+ },
+ {
+  "id": "s15_huehner_picken",
+  "start": 15.7,
+  "end": 16.4,
+  "dur": 0.7
+ },
+ {
+  "id": "s16_mike_pickt",
+  "start": 16.4,
+  "end": 17.5,
+  "dur": 1.1
+ },
+ {
+  "id": "s17_kiste",
+  "start": 17.5,
+  "end": 19.0,
+  "dur": 1.5
+ },
+ {
+  "id": "s18_milch_pipette",
+  "start": 19.0,
+  "end": 20.0,
+  "dur": 1.0
+ },
+ {
+  "id": "s19_tropfen",
+  "start": 20.0,
+  "end": 20.7,
+  "dur": 0.7
+ },
+ {
+  "id": "s20_pipette_hals",
+  "start": 20.7,
+  "end": 21.6,
+  "dur": 0.9
+ },
+ {
+  "id": "s21_roentgen_tropfen",
+  "start": 21.6,
+  "end": 22.8,
+  "dur": 1.2
+ },
+ {
+  "id": "s22_labor",
+  "start": 22.8,
+  "end": 24.05,
+  "dur": 1.25
+ },
+ {
+  "id": "s23_roentgen_schnitt",
+  "start": 24.05,
+  "end": 25.3,
+  "dur": 1.25
+ },
+ {
+  "id": "s24_roentgen_hirnstamm",
+  "start": 25.3,
+  "end": 26.65,
+  "dur": 1.35
+ },
+ {
+  "id": "s25_impulse",
+  "start": 26.65,
+  "end": 27.8,
+  "dur": 1.15
+ },
+ {
+  "id": "s26_mike_laeuft_roentgen",
+  "start": 27.8,
+  "end": 29.05,
+  "dur": 1.25
+ },
+ {
+  "id": "s27_zelt",
+  "start": 29.05,
+  "end": 30.15,
+  "dur": 1.1
+ },
+ {
+  "id": "s28_karte",
+  "start": 30.15,
+  "end": 31.6,
+  "dur": 1.45
+ },
+ {
+  "id": "s29_motel",
+  "start": 31.6,
+  "end": 33.15,
+  "dur": 1.55
+ },
+ {
+  "id": "s30_roentgen_block",
+  "start": 33.15,
+  "end": 33.8,
+  "dur": 0.65
+ },
+ {
+  "id": "s31_leere_kiste",
+  "start": 33.8,
+  "end": 34.95,
+  "dur": 1.15
+ },
+ {
+  "id": "s32_ortsschild",
+  "start": 34.95,
+  "end": 36.0,
+  "dur": 1.05
+ },
+ {
+  "id": "s33_festival",
+  "start": 36.0,
+  "end": 37.4,
+  "dur": 1.4
+ },
+ {
+  "id": "s34_banner",
+  "start": 37.4,
+  "end": 38.9,
+  "dur": 1.5
+ }
+]
