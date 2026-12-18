@@ -99,6 +99,15 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
   - Das ganze Video auf Keanus Rechner mit Grafikkarte rendern (Blender lokal, per Remote Control mit der Session verbunden) oder auf einer GPU-Renderfarm.
 - Realistische Figuren brauchen fertige Assets. Hosts für Asset-Downloads sind in der Cloud gesperrt, nur Paketregister sind erreichbar. Assets lädt Keanu auf seinem Rechner herunter.
 - Fehlt ein Programm oder Zugang: Keanu Schritt für Schritt erklären, was er einrichten muss.
+- Gemeinsame Blender-Bausteine liegen im Repo unter `3d-storys/blender/lib.py` (Huhn, Licht, Kamera, Materialien). Wiederverwenden statt neu bauen.
+- Technische Stolperfallen (gemessen 18.12.2026, Blender 5.3.1):
+  - EEVEE läuft in der Cloud nicht (keine Grafikschnittstelle). Immer Cycles auf der CPU.
+  - Haar-Partikel: `factor_random` größer 0 macht Haare ca. 14-mal länger, also auf 0 lassen. `hair_length` immer als Letztes setzen, und vorher die Objekt-Skalierung anwenden.
+  - Himmel (Sky Texture): `sun_rotation` 0 bedeutet Sonne in Richtung +Y.
+  - Silhouetten: Den Himmel nur für Kamerastrahlen hell machen (Light Path, Is Camera Ray), sonst hellt er die Figur auf.
+  - Im Hochformat ist der horizontale Bildwinkel klein. Wichtige Objekte nah zusammenstellen.
+  - Vorschau-Standbild (540x960, 64 Samples): ca. 1 bis 2 Minuten pro Bild in der Cloud.
+- Ohne fertige Modelle sehen selbst gebaute Figuren stilisiert bzw. spielzeughaft aus. Für den Referenz-Look braucht es Assets (Huhn/Tiere, Menschen mit Rig, Animationen).
 
 ## 8. Originalität
 - Den Stil übernehmen, aber NIE fremde Logos, Figuren, Texte, Stimmen, Musik oder Ausschnitte aus Referenzvideos verwenden. Alle Figuren und Szenen werden selbst gebaut oder aus Assets mit passender Lizenz.
