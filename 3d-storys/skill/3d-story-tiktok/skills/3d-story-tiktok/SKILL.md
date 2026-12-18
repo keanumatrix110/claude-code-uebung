@@ -1,6 +1,6 @@
 ---
 name: "3d-story-tiktok"
-description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose wahre Fälle, 35-55 s, Blender + HyperFrames). Bei jedem neuen Video und jedem Feedback dazu nutzen."
+description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose wahre Fälle, aktuell 30-40 s, Blender + HyperFrames). Bei jedem neuen Video und jedem Feedback dazu nutzen."
 ---
 
 # 3D-Story-TikToks (Faceless, Deutsch)
@@ -12,7 +12,9 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 - Keine Em-Dashes in Texten an Keanu.
 
 ## 1. Format
-- Sprache: Deutsch. Länge des Inhalts: 35 bis 55 Sekunden.
+- Sprache: Deutsch.
+- Länge des Inhalts: AKTUELL 30 bis 40 Sekunden, solange der Account unter 10.000 Follower hat (Feedback 18.12.2026). Danach wieder 35 bis 55 s erlaubt, aber nur nach Rücksprache.
+- Nie künstlich strecken, keine Füllsätze, keine Wiederholungen, keine Langeweile. Passt ein Fall nicht in 40 s, wird gekürzt, nicht gedehnt. Ist er in 30 s auserzählt, darf er auch so kurz bleiben.
 - Hochformat 9:16, 1080x1920, 30 fps.
 - Stil: kuriose, wahre Geschichten, realistische 3D-Animation, ruhige Erzählstimme.
 - Stimme ab Frame 1, kein Titel, kein Logo, keine Begrüßung, kein Intro.
@@ -38,7 +40,8 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
   - Hinweis aus der Messung: Die Referenzen starten mit einer kuriosen Behauptung oder Szene, nicht mit einer Frage. Keanus Regel gilt trotzdem. Die Frage soll deshalb in den ersten 3 Sekunden schon das erste seltsame Bild zeigen.
 - Jeder Halbsatz bekommt ein eigenes Bild, das genau zeigt, was die Stimme gerade sagt (Referenz: "Dosen werfen" zeigt fliegende Dosen).
 - Bildtakt: Ziel ca. 1 s pro Bild (Referenz-Median 0,9 bis 1,0 s). Kein Bild steht länger als 2 s. Lange Halbsätze bekommen 2 Bilder.
-- Sprechtempo Deutsch: ca. 2,5 bis 2,8 Wörter/s. Daraus Wortbudget: 35 s = ca. 90 bis 100 Wörter, 45 s = ca. 115 bis 125, 55 s = ca. 140 bis 150.
+- Sprechtempo Deutsch: ca. 2,5 bis 2,8 Wörter/s. Daraus Wortbudget: 30 s = ca. 75 bis 85 Wörter, 35 s = ca. 90 bis 100, 40 s = ca. 100 bis 110 (Obergrenze, solange unter 10.000 Follower). Später: 45 s = ca. 115 bis 125, 55 s = ca. 140 bis 150.
+- Jeder Satz muss die Geschichte vorantreiben. Streichtest: Fehlt der Satz, versteht man den Fall trotzdem? Dann fliegt er raus.
 - Pausen zwischen Sätzen kurz: 0,3 s, höchstens 0,6 s.
 - Spannungsbogen (gemessen):
   - 0 bis 5 s: kurioser Einstieg (Frage) und sofort die Warum-Lücke öffnen.
@@ -114,4 +117,5 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 
 ## 10. Feedback-Log
 (Neueste Einträge oben. Format: Datum | Feedback | daraus abgeleitete Regel)
+- 18.12.2026 | Bis 10.000 Follower alle Videos ca. 30 bis 40 s, nicht künstlich gestreckt, keine Langeweile | Abschnitt 1 (Länge 30 bis 40 s, nie strecken) und Abschnitt 4 (Wortbudget bis 110 Wörter, Streichtest).
 - 18.12.2026 | Referenzanalyse von 3 Videos | Abschnitt 1, 4, 5, 6, 7 und 9 mit gemessenen Werten gefüllt.
