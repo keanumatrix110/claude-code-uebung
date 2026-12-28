@@ -1,0 +1,619 @@
+{
+ "sprache": "de",
+ "dauer": 43.72,
+ "woerter_pro_s": 2.79,
+ "zeichen_pro_s": 15.71,
+ "text": "was passiert, wenn du 10 .000 km tief in die Erde borst? Nach gut 12 km schlegst du das tiefste Loch der Welt. 180° heiß und das Gestein gibt nach wie Plastik, aber dein Bohrer ist unzerstörbar. Darunter wartet kein Lava mehr, sondern fast 2 .900 km Gestein. Dann brichst du durch in einen Ozean aus flüssigem Eisen. Und darin schwebt eine Kugel aus Metall, fast so heiß wie die Oberfläche der Sonne. Bei Kilometer 6 .371 bis zu plötzlich schwerelos. Du bist im Mittelpunkt der Erde. Dein Bohrer läuft weiter, nur gibt es hier kein unten mehr. Ab jetzt borst du nach oben. Und bei Kilometer 10 .000 steckst du tief unter dem Spazifik. Der schnellste Weg nach Hause, einfach weiterbohren.",
+ "woerter": [
+  {
+   "wort": "was",
+   "start": 0.0,
+   "ende": 0.18
+  },
+  {
+   "wort": "passiert,",
+   "start": 0.18,
+   "ende": 0.68
+  },
+  {
+   "wort": "wenn",
+   "start": 1.0,
+   "ende": 1.1
+  },
+  {
+   "wort": "du",
+   "start": 1.1,
+   "ende": 1.2
+  },
+  {
+   "wort": "10",
+   "start": 1.2,
+   "ende": 1.46
+  },
+  {
+   "wort": ".000",
+   "start": 1.46,
+   "ende": 1.78
+  },
+  {
+   "wort": "km",
+   "start": 1.78,
+   "ende": 1.98
+  },
+  {
+   "wort": "tief",
+   "start": 1.98,
+   "ende": 2.5
+  },
+  {
+   "wort": "in",
+   "start": 2.5,
+   "ende": 2.7
+  },
+  {
+   "wort": "die",
+   "start": 2.7,
+   "ende": 2.8
+  },
+  {
+   "wort": "Erde",
+   "start": 2.8,
+   "ende": 2.94
+  },
+  {
+   "wort": "borst?",
+   "start": 2.94,
+   "ende": 3.42
+  },
+  {
+   "wort": "Nach",
+   "start": 3.82,
+   "ende": 3.96
+  },
+  {
+   "wort": "gut",
+   "start": 3.96,
+   "ende": 4.22
+  },
+  {
+   "wort": "12",
+   "start": 4.22,
+   "ende": 4.64
+  },
+  {
+   "wort": "km",
+   "start": 4.64,
+   "ende": 4.94
+  },
+  {
+   "wort": "schlegst",
+   "start": 4.94,
+   "ende": 5.64
+  },
+  {
+   "wort": "du",
+   "start": 5.64,
+   "ende": 5.74
+  },
+  {
+   "wort": "das",
+   "start": 5.74,
+   "ende": 5.9
+  },
+  {
+   "wort": "tiefste",
+   "start": 5.9,
+   "ende": 6.28
+  },
+  {
+   "wort": "Loch",
+   "start": 6.28,
+   "ende": 6.48
+  },
+  {
+   "wort": "der",
+   "start": 6.48,
+   "ende": 6.66
+  },
+  {
+   "wort": "Welt.",
+   "start": 6.66,
+   "ende": 6.9
+  },
+  {
+   "wort": "180°",
+   "start": 7.66,
+   "ende": 8.22
+  },
+  {
+   "wort": "heiß",
+   "start": 8.22,
+   "ende": 8.56
+  },
+  {
+   "wort": "und",
+   "start": 8.56,
+   "ende": 9.08
+  },
+  {
+   "wort": "das",
+   "start": 9.08,
+   "ende": 9.24
+  },
+  {
+   "wort": "Gestein",
+   "start": 9.24,
+   "ende": 9.7
+  },
+  {
+   "wort": "gibt",
+   "start": 9.7,
+   "ende": 9.88
+  },
+  {
+   "wort": "nach",
+   "start": 9.88,
+   "ende": 10.1
+  },
+  {
+   "wort": "wie",
+   "start": 10.1,
+   "ende": 10.24
+  },
+  {
+   "wort": "Plastik,",
+   "start": 10.24,
+   "ende": 10.78
+  },
+  {
+   "wort": "aber",
+   "start": 11.04,
+   "ende": 11.2
+  },
+  {
+   "wort": "dein",
+   "start": 11.2,
+   "ende": 11.34
+  },
+  {
+   "wort": "Bohrer",
+   "start": 11.34,
+   "ende": 11.62
+  },
+  {
+   "wort": "ist",
+   "start": 11.62,
+   "ende": 11.84
+  },
+  {
+   "wort": "unzerstörbar.",
+   "start": 11.84,
+   "ende": 12.52
+  },
+  {
+   "wort": "Darunter",
+   "start": 12.9,
+   "ende": 13.18
+  },
+  {
+   "wort": "wartet",
+   "start": 13.18,
+   "ende": 13.56
+  },
+  {
+   "wort": "kein",
+   "start": 13.56,
+   "ende": 13.84
+  },
+  {
+   "wort": "Lava",
+   "start": 13.84,
+   "ende": 14.08
+  },
+  {
+   "wort": "mehr,",
+   "start": 14.08,
+   "ende": 14.42
+  },
+  {
+   "wort": "sondern",
+   "start": 14.78,
+   "ende": 14.94
+  },
+  {
+   "wort": "fast",
+   "start": 14.94,
+   "ende": 15.24
+  },
+  {
+   "wort": "2",
+   "start": 15.24,
+   "ende": 15.6
+  },
+  {
+   "wort": ".900",
+   "start": 15.6,
+   "ende": 16.42
+  },
+  {
+   "wort": "km",
+   "start": 16.42,
+   "ende": 16.9
+  },
+  {
+   "wort": "Gestein.",
+   "start": 16.9,
+   "ende": 17.58
+  },
+  {
+   "wort": "Dann",
+   "start": 17.84,
+   "ende": 18.02
+  },
+  {
+   "wort": "brichst",
+   "start": 18.02,
+   "ende": 18.36
+  },
+  {
+   "wort": "du",
+   "start": 18.36,
+   "ende": 18.44
+  },
+  {
+   "wort": "durch",
+   "start": 18.44,
+   "ende": 18.72
+  },
+  {
+   "wort": "in",
+   "start": 18.72,
+   "ende": 19.1
+  },
+  {
+   "wort": "einen",
+   "start": 19.1,
+   "ende": 19.36
+  },
+  {
+   "wort": "Ozean",
+   "start": 19.36,
+   "ende": 19.84
+  },
+  {
+   "wort": "aus",
+   "start": 19.84,
+   "ende": 20.02
+  },
+  {
+   "wort": "flüssigem",
+   "start": 20.02,
+   "ende": 20.54
+  },
+  {
+   "wort": "Eisen.",
+   "start": 20.54,
+   "ende": 20.76
+  },
+  {
+   "wort": "Und",
+   "start": 21.18,
+   "ende": 21.34
+  },
+  {
+   "wort": "darin",
+   "start": 21.34,
+   "ende": 21.72
+  },
+  {
+   "wort": "schwebt",
+   "start": 21.72,
+   "ende": 22.04
+  },
+  {
+   "wort": "eine",
+   "start": 22.04,
+   "ende": 22.22
+  },
+  {
+   "wort": "Kugel",
+   "start": 22.22,
+   "ende": 22.56
+  },
+  {
+   "wort": "aus",
+   "start": 22.56,
+   "ende": 22.74
+  },
+  {
+   "wort": "Metall,",
+   "start": 22.74,
+   "ende": 23.06
+  },
+  {
+   "wort": "fast",
+   "start": 23.46,
+   "ende": 23.64
+  },
+  {
+   "wort": "so",
+   "start": 23.64,
+   "ende": 23.84
+  },
+  {
+   "wort": "heiß",
+   "start": 23.84,
+   "ende": 24.06
+  },
+  {
+   "wort": "wie",
+   "start": 24.06,
+   "ende": 24.28
+  },
+  {
+   "wort": "die",
+   "start": 24.28,
+   "ende": 24.38
+  },
+  {
+   "wort": "Oberfläche",
+   "start": 24.38,
+   "ende": 24.88
+  },
+  {
+   "wort": "der",
+   "start": 24.88,
+   "ende": 25.06
+  },
+  {
+   "wort": "Sonne.",
+   "start": 25.06,
+   "ende": 25.34
+  },
+  {
+   "wort": "Bei",
+   "start": 25.64,
+   "ende": 25.74
+  },
+  {
+   "wort": "Kilometer",
+   "start": 25.74,
+   "ende": 26.3
+  },
+  {
+   "wort": "6",
+   "start": 26.3,
+   "ende": 26.62
+  },
+  {
+   "wort": ".371",
+   "start": 26.62,
+   "ende": 28.22
+  },
+  {
+   "wort": "bis",
+   "start": 28.22,
+   "ende": 28.36
+  },
+  {
+   "wort": "zu",
+   "start": 28.36,
+   "ende": 28.56
+  },
+  {
+   "wort": "plötzlich",
+   "start": 28.56,
+   "ende": 28.96
+  },
+  {
+   "wort": "schwerelos.",
+   "start": 28.96,
+   "ende": 29.7
+  },
+  {
+   "wort": "Du",
+   "start": 30.14,
+   "ende": 30.32
+  },
+  {
+   "wort": "bist",
+   "start": 30.32,
+   "ende": 30.52
+  },
+  {
+   "wort": "im",
+   "start": 30.52,
+   "ende": 30.74
+  },
+  {
+   "wort": "Mittelpunkt",
+   "start": 30.74,
+   "ende": 31.16
+  },
+  {
+   "wort": "der",
+   "start": 31.16,
+   "ende": 31.34
+  },
+  {
+   "wort": "Erde.",
+   "start": 31.34,
+   "ende": 31.56
+  },
+  {
+   "wort": "Dein",
+   "start": 32.08,
+   "ende": 32.32
+  },
+  {
+   "wort": "Bohrer",
+   "start": 32.32,
+   "ende": 32.6
+  },
+  {
+   "wort": "läuft",
+   "start": 32.6,
+   "ende": 32.92
+  },
+  {
+   "wort": "weiter,",
+   "start": 32.92,
+   "ende": 33.32
+  },
+  {
+   "wort": "nur",
+   "start": 33.66,
+   "ende": 33.86
+  },
+  {
+   "wort": "gibt",
+   "start": 33.86,
+   "ende": 34.06
+  },
+  {
+   "wort": "es",
+   "start": 34.06,
+   "ende": 34.24
+  },
+  {
+   "wort": "hier",
+   "start": 34.24,
+   "ende": 34.38
+  },
+  {
+   "wort": "kein",
+   "start": 34.38,
+   "ende": 34.62
+  },
+  {
+   "wort": "unten",
+   "start": 34.62,
+   "ende": 34.94
+  },
+  {
+   "wort": "mehr.",
+   "start": 34.94,
+   "ende": 35.22
+  },
+  {
+   "wort": "Ab",
+   "start": 35.52,
+   "ende": 35.66
+  },
+  {
+   "wort": "jetzt",
+   "start": 35.66,
+   "ende": 35.86
+  },
+  {
+   "wort": "borst",
+   "start": 35.86,
+   "ende": 36.2
+  },
+  {
+   "wort": "du",
+   "start": 36.2,
+   "ende": 36.32
+  },
+  {
+   "wort": "nach",
+   "start": 36.32,
+   "ende": 36.44
+  },
+  {
+   "wort": "oben.",
+   "start": 36.44,
+   "ende": 36.7
+  },
+  {
+   "wort": "Und",
+   "start": 37.14,
+   "ende": 37.3
+  },
+  {
+   "wort": "bei",
+   "start": 37.3,
+   "ende": 37.48
+  },
+  {
+   "wort": "Kilometer",
+   "start": 37.48,
+   "ende": 37.96
+  },
+  {
+   "wort": "10",
+   "start": 37.96,
+   "ende": 38.22
+  },
+  {
+   "wort": ".000",
+   "start": 38.22,
+   "ende": 38.6
+  },
+  {
+   "wort": "steckst",
+   "start": 38.6,
+   "ende": 39.1
+  },
+  {
+   "wort": "du",
+   "start": 39.1,
+   "ende": 39.22
+  },
+  {
+   "wort": "tief",
+   "start": 39.22,
+   "ende": 39.46
+  },
+  {
+   "wort": "unter",
+   "start": 39.46,
+   "ende": 39.82
+  },
+  {
+   "wort": "dem",
+   "start": 39.82,
+   "ende": 40.02
+  },
+  {
+   "wort": "Spazifik.",
+   "start": 40.02,
+   "ende": 40.74
+  },
+  {
+   "wort": "Der",
+   "start": 41.0,
+   "ende": 41.12
+  },
+  {
+   "wort": "schnellste",
+   "start": 41.12,
+   "ende": 41.52
+  },
+  {
+   "wort": "Weg",
+   "start": 41.52,
+   "ende": 41.72
+  },
+  {
+   "wort": "nach",
+   "start": 41.72,
+   "ende": 41.94
+  },
+  {
+   "wort": "Hause,",
+   "start": 41.94,
+   "ende": 42.26
+  },
+  {
+   "wort": "einfach",
+   "start": 42.68,
+   "ende": 42.98
+  },
+  {
+   "wort": "weiterbohren.",
+   "start": 42.98,
+   "ende": 43.72
+  }
+ ]
+}

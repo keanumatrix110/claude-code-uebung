@@ -20,8 +20,8 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 ## 2. Ablauf mit festen Freigaben
 1. Fall finden und prüfen (Abschnitt 3).
 2. Skript + Shotlist zeigen. STOPP, auf Okay warten.
-3. Ein paar Standbilder (3 bis 5 Schlüsselbilder, in Blender gerendert) zeigen. STOPP, auf Okay warten.
-4. Erst nach Okay das ganze Video bauen. Ohne Okay nie das volle Video rendern.
+3. Keine Standbilder zur Freigabe zeigen (Feedback vom 28.12.2026). Intern trotzdem jede Einstellung als Einzelbild prüfen, bevor gerendert wird.
+4. Nach dem Okay zum Skript direkt das ganze Video bauen und fertig liefern.
 
 ## 3. Nur echte Fälle, nur belegte Fakten
 - Typ B ist ein Gedankenexperiment, kein Fall. Dort gilt die Regel für die Fakten: Jede Zahl und jede Folge muss belegt oder nachvollziehbar aus belegten Werten berechnet sein. Rechenweg in `quellen.md` notieren.
@@ -74,4 +74,5 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 
 ## 10. Feedback-Log
 (Neueste Einträge oben. Format: Datum | Feedback | daraus abgeleitete Regel)
+- 28.12.2026 | Keanu möchte das fertige Video direkt, ohne Standbilder. | Standbild-Freigabe gestrichen, Abschnitt 2 geändert.
 - 28.12.2026 | Keanu möchte Videos wie "Was passiert, wenn du 10.000 km in die Erde bohrst" mit starker Hook und einem Mittelteil, der nicht langweilig wird. | Typ B eingeführt (Abschnitte 1, 3, 4b).
