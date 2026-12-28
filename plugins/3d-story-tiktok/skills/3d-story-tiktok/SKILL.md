@@ -38,7 +38,7 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 - Skript immer mit Shotlist liefern: Tabelle mit Halbsatz | Start-Ende (s) | Bildinhalt | Kamera | SFX.
 - Spannung bis zum Ende halten, Twist/Auflösung erst kurz vor Schluss.
 
-- Länge vor dem Zeigen prüfen: etwa 16 Zeichen pro Sekunde, Zahlen ausgeschrieben zählen, plus kurze Pausen. Das ist ein Startwert, nach der ersten echten Sprachaufnahme durch den gemessenen Wert ersetzen.
+- Länge vor dem Zeigen prüfen: etwa 16 Zeichen pro Sekunde, Zahlen ausgeschrieben zählen, plus kurze Pausen. Zwei kurze ElevenLabs-Hörproben (Dennis Hoffmann, Hannes) lagen bei 22 und 17 Zeichen pro Sekunde, 16 ist also vorsichtig gerechnet. Das ist ein Startwert, nach der ersten echten Sprachaufnahme durch den gemessenen Wert ersetzen.
 - Halbsätze, die länger als 2 Sekunden dauern, bekommen zwei Bilder.
 
 ## 4b. Zusatzregeln für "Was passiert, wenn du ..."
@@ -67,6 +67,7 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 
 ## 9. Referenzvideos analysieren (Methode)
 - Zuerst `scripts/analyse.sh VIDEO AUSGABEORDNER` ausführen. Es misst Technikdaten, Schnitte und Einstellungslängen, Helligkeit/Kontrast/Sättigung, Lautheit und Pausen und legt ein Standbild pro Sekunde ab. Danach alle Standbilder ansehen.
+- Transkript und Sprechtempo: `scripts/transkript.py TON AUSGABE.json [sprache]` (vorher `pip install faster-whisper`; die Umgebung muss huggingface.co und us.aws.cdn.hf.co erlauben, in "Neu" am 28.12.2026 freigegeben). Einzelne Wörter können falsch erkannt werden, Transkript gegenlesen.
 - Liegt kein Video vor, das klar sagen. Nie Werte über ein Video erfinden, das nicht gemessen wurde.
 - Werte messen, nicht schätzen: `ffprobe` (Länge, fps, Auflösung), Schnitterkennung mit `ffmpeg -vf "select='gt(scene,0.3)',showinfo"`, Lautheit mit `ebur128`, Standbild pro Sekunde, Transkript mit Wort-Zeitstempeln.
 - Ergebnis Sekunde für Sekunde als Tabelle festhalten und die Regeln in Abschnitt 5 damit füllen.
