@@ -1,7 +1,7 @@
 # 001: 10.000 Kilometer in die Erde bohren
 
-Status: Entwurf, wartet auf Freigabe. Typ B ("Was passiert, wenn du ...").
-Geschätzte Länge: 52 Sekunden (aus der Textlänge berechnet, noch nicht mit echter Stimme gemessen).
+Status: Video gebaut am 28.12.2026, 44,5 Sekunden. Typ B ("Was passiert, wenn du ...").
+Die Shotlist unten ist der ursprüngliche Plan mit geschätzten Zeiten. Die tatsächlichen 35 Einstellungen stehen in `projekt/shots.py`.
 
 ## Sprechertext
 

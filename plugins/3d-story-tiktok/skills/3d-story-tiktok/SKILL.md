@@ -52,7 +52,14 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 ## 5. Bildsprache, Stimme, Untertitel, Musik
 (Wird nach der Analyse des Referenzvideos mit gemessenen Werten ergänzt: Einstieg, Schnittfrequenz, Figuren, Farben, Licht, Kamera, Untertitel-Stil, Stimme, Musik, Lautstärken.)
 
+Vorläufige eigene Werte aus Video 001 (NICHT aus einem Referenzvideo gemessen, nach der Analyse ersetzen):
+- 35 Einstellungen in 44,5 s, jede 0,75 bis 1,95 s lang, Schnitt immer auf ein gesprochenes Wort.
+- Untertitel: Montserrat 900, 80 px bei 1080 Breite, weiß mit schwarzer Kontur, Schlüsselwort gelb (#ffc21a), 2 bis 3 Wörter, Mitte bei etwa 70 % der Höhe.
+- Wiederkehrende eigene Figur: gelber Helm, blaue Jacke, oranges Bohrfahrzeug.
+- Farbwandel pro Station (grün, grau, braun, orange, Gold, Blau), damit jede Etappe neu wirkt.
+
 ## 6. Sound
+- Lautheit: Gesamt -14 LUFS, Spitze höchstens -1 dB. Vor dem Mischen: Stimme -16, Musik -33, Effekte -32 LUFS.
 - Wenige, leise Soundeffekte, die genau zum Bild passen und synchron zum Ereignis im Bild liegen.
 - Stimme bleibt immer klar im Vordergrund.
 
@@ -61,6 +68,11 @@ description: "Regeln und Ablauf für Keanus deutsche 3D-Story-TikToks (kuriose w
 - Schnitt, Untertitel, Ton: HyperFrames (npm-Paket `hyperframes`, HTML-Kompositionen, Render zu MP4).
 - Einrichtung in einer neuen Cloud-Session (getestet am 28.12.2026): `python3 -m venv v && v/bin/pip install bpy` (Blender 5.3.1, Python 3.13) und `npm i hyperframes` (0.10.80, Node ab 22.19).
 - Grenzen der Cloud-Umgebung beachten: 4 CPU-Kerne, keine GPU, begrenzte Netzwerkziele. Gemessen mit einer sehr einfachen Testszene (eine Kugel, Cycles, Entrauschen, 16 Samples): 1080x1920 etwa 15 s pro Bild, 720x1280 etwa 6 s pro Bild. Echte Szenen dauern länger. Vor dem Vollrender Renderzeit an echten Szenen messen und Keanu nennen. Fehlt ein Programm oder Zugang, Keanu Schritt für Schritt erklären, was er einrichten muss.
+
+- Stimme: ElevenLabs nur mit Guthaben (am 28.12.2026 leer). Kostenloser Ersatz: Piper mit "de_DE-thorsten-high" (CC0), length_scale 1.09, Zahlen ausschreiben.
+- Rendern ohne Grafikkarte: Cycles mit 8 Samples, OpenImageDenoise auf FAST, `use_light_tree=False` (halbiert die Zeit bei leuchtenden Flächen), 540x960, 24 fps, danach hochskalieren. Video 001: 1.066 Bilder in gut 1 Stunde 40 Minuten. EEVEE ist hier ohne Grafikkarte etwa sechsmal langsamer.
+- Farbe: View Transform "Khronos PBR Neutral", sonst wird Orange zu Rosa.
+- Bausteine wiederverwenden: `videos/001-erde-bohren/projekt/` (lib.py mit Figur, Fahrzeug, Tunnel, Erde, Meer; shots.py; comp.py).
 
 ## 8. Originalität
 - Den Stil übernehmen, aber NIE fremde Logos, Figuren, Texte, Stimmen oder Ausschnitte aus Referenzvideos verwenden. Alle Figuren und Szenen werden selbst gebaut.
