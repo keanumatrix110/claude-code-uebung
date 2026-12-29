@@ -71,6 +71,7 @@ Vorläufige eigene Werte aus Video 001 (NICHT aus einem Referenzvideo gemessen, 
 
 - Stimme: ElevenLabs nur mit Guthaben (am 28.12.2026 leer). Kostenloser Ersatz: Piper mit "de_DE-thorsten-high" (CC0), length_scale 1.09, Zahlen ausschreiben.
 - Rendern ohne Grafikkarte: Cycles mit 8 Samples, OpenImageDenoise auf FAST, `use_light_tree=False` (halbiert die Zeit bei leuchtenden Flächen), 540x960, 24 fps, danach hochskalieren. Video 001: 1.066 Bilder in gut 1 Stunde 40 Minuten. EEVEE ist hier ohne Grafikkarte etwa sechsmal langsamer.
+- Keanus PC: AMD Radeon RX 7700 XT, 12 GB (Rechnung vom 19.11.2024). In Blender Cycles mit HIP nutzen. Noch nicht verbunden und nicht gemessen (Stand 29.12.2026).
 - Farbe: View Transform "Khronos PBR Neutral", sonst wird Orange zu Rosa.
 - Bausteine wiederverwenden: `videos/001-erde-bohren/projekt/` (lib.py mit Figur, Fahrzeug, Tunnel, Erde, Meer; shots.py; comp.py).
 
