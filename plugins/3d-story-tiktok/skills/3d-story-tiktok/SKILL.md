@@ -69,7 +69,7 @@ Vorläufige eigene Werte aus Video 001 (NICHT aus einem Referenzvideo gemessen, 
 - Einrichtung in einer neuen Cloud-Session (getestet am 28.12.2026): `python3 -m venv v && v/bin/pip install bpy` (Blender 5.3.1, Python 3.13) und `npm i hyperframes` (0.10.80, Node ab 22.19).
 - Grenzen der Cloud-Umgebung beachten: 4 CPU-Kerne, keine GPU, begrenzte Netzwerkziele. Gemessen mit einer sehr einfachen Testszene (eine Kugel, Cycles, Entrauschen, 16 Samples): 1080x1920 etwa 15 s pro Bild, 720x1280 etwa 6 s pro Bild. Echte Szenen dauern länger. Vor dem Vollrender Renderzeit an echten Szenen messen und Keanu nennen. Fehlt ein Programm oder Zugang, Keanu Schritt für Schritt erklären, was er einrichten muss.
 
-- Stimme: ElevenLabs nur mit Guthaben (am 28.12.2026 leer). Kostenloser Ersatz: Piper mit "de_DE-thorsten-high" (CC0), length_scale 1.09, Zahlen ausschreiben.
+- Stimme: ElevenLabs nur mit Guthaben (am 28.12.2026 leer). Kostenloser Ersatz: Qwen3-TTS-12Hz-1.7B-VoiceDesign (Apache 2.0, `pip install qwen-tts`, etwa 7 s Rechenzeit pro Sekunde Ton ohne Grafikkarte). Skript: `videos/001-erde-bohren/projekt/stimme.py`. Welche Stimme Keanu wählt, hier eintragen (Hörproben vom 29.12.2026: A tief, B jung, C Frau).
 - Rendern ohne Grafikkarte: Cycles mit 8 Samples, OpenImageDenoise auf FAST, `use_light_tree=False` (halbiert die Zeit bei leuchtenden Flächen), 540x960, 24 fps, danach hochskalieren. Video 001: 1.066 Bilder in gut 1 Stunde 40 Minuten. EEVEE ist hier ohne Grafikkarte etwa sechsmal langsamer.
 - Keanus PC: AMD Radeon RX 7700 XT, 12 GB (Rechnung vom 19.11.2024). In Blender Cycles mit HIP nutzen. Noch nicht verbunden und nicht gemessen (Stand 29.12.2026).
 - Farbe: View Transform "Khronos PBR Neutral", sonst wird Orange zu Rosa.
@@ -87,5 +87,8 @@ Vorläufige eigene Werte aus Video 001 (NICHT aus einem Referenzvideo gemessen, 
 
 ## 10. Feedback-Log
 (Neueste Einträge oben. Format: Datum | Feedback | daraus abgeleitete Regel)
+- 29.12.2026 | Video 001: Stimme schlecht. | Piper "Thorsten" nie wieder verwenden. Vor dem Rendern immer eine kurze Hörprobe der Stimme schicken und Keanu wählen lassen.
+- 29.12.2026 | Video 001: Tempo vielleicht noch etwas zu schnell. | Ruhiger erzählen, längere Pausen zwischen den Sätzen, Zielwert etwa 14 statt 16 Zeichen pro Sekunde. Einstellungen im Schnitt etwa 1,5 s, höchstens 2 s.
+- 29.12.2026 | Video 001: Figur ist in Ordnung. | Figur (gelber Helm, blaue Jacke) beibehalten.
 - 28.12.2026 | Keanu möchte das fertige Video direkt, ohne Standbilder. | Standbild-Freigabe gestrichen, Abschnitt 2 geändert.
 - 28.12.2026 | Keanu möchte Videos wie "Was passiert, wenn du 10.000 km in die Erde bohrst" mit starker Hook und einem Mittelteil, der nicht langweilig wird. | Typ B eingeführt (Abschnitte 1, 3, 4b).
